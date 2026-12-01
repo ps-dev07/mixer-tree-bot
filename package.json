@@ -1,0 +1,19 @@
+{
+  "name": "mixer-tree-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot for decorating a community tree and tracking event participation.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/registerCommands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT"
+}
